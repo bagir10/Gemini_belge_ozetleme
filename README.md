@@ -10,4 +10,4 @@ Kurulum
    GEMINI_API_KEY=api_anahtariniz
    GEMINI_MODEL=gemini-3.6-flash
 Çalıştırma
-python AdSoyad_gemini_belge_ozetleme.py
+python Baghir_Asadullayev_gemini_belge_ozetleme.py
